@@ -20,7 +20,7 @@ title: About Me
      4. Replace YOUR_FILE_ID below
      ──────────────────────────────────────────────────────── -->
 
-<img class="profile-photo" src="https://www.magnific.com/free-photos-vectors/sport" alt="Profile Photo">
+<img class="profile-photo" src="https://share.google/JCzkB8nHKXD96w2wb" alt="Profile Photo">
 
 
 <div class="profile-info" markdown>
